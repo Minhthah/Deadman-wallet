@@ -1,24 +1,20 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+build/*
+traces/*
+.trace
+.coverage*
+Pub.*.toml
+# Move build artifacts
+target/
+.move/
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# OS files
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+# Private keys (Cực kỳ quan trọng: Không bao giờ đẩy file chứa key lên Git)
+*.key
+.sui/
+node_modules
+
+
+
